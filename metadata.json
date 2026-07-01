@@ -1,0 +1,8 @@
+{
+  "name": "Coding Magic",
+  "description": "A fun and interactive playground to teach 3rd graders basic Lua programming concepts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
